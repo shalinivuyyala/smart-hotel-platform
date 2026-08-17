@@ -15,6 +15,10 @@ def home():
         Room reservation and guest experience
         management system
     </p>
+
+    <p>
+        Backend API is running successfully.
+    </p>
     """
 
 
@@ -55,7 +59,20 @@ def booking():
     <p>
         Room booking feature is available.
     </p>
+
+    <p>
+        Booking service is running successfully.
+    </p>
     """
+
+
+@app.route("/health")
+def health():
+
+    return jsonify({
+        "status": "healthy",
+        "service": "Smart Hotel Backend"
+    })
 
 
 if __name__ == "__main__":
