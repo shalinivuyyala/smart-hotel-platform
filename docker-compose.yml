@@ -1,0 +1,35 @@
+services:
+
+  app:
+    build: .
+    container_name: smart-hotel-app
+
+    ports:
+      - "5000:5000"
+
+    environment:
+      DB_HOST: db
+      DB_USER: hoteluser
+      DB_PASSWORD: hotelpass
+      DB_NAME: hoteldb
+
+    depends_on:
+      - db
+
+
+  db:
+    image: mysql:8.0
+    container_name: smart-hotel-db
+
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: hoteldb
+      MYSQL_USER: hoteluser
+      MYSQL_PASSWORD: hotelpass
+
+    volumes:
+      - hotel_data:/var/lib/mysql
+
+
+volumes:
+  hotel_data:

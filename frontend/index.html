@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Hotel Reservation</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Smart Hotel Reservation</h1>
+        <p>Guest Experience Management Platform</p>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <h2>Welcome to Smart Hotel</h2>
+
+            <p>
+                Find your perfect room and make your reservation easily.
+            </p>
+
+            <button onclick="showRooms()">
+                View Available Rooms
+            </button>
+        </section>
+
+
+        <section id="rooms">
+
+            <h2>Available Rooms</h2>
+
+
+            <div class="room">
+
+                <h3>Room 101 - Single</h3>
+
+                <p>
+                    Price: ₹2000 per night
+                </p>
+
+                <button>
+                    Book Now
+                </button>
+
+            </div>
+
+
+            <div class="room">
+
+                <h3>Room 102 - Double</h3>
+
+                <p>
+                    Price: ₹3500 per night
+                </p>
+
+                <button>
+                    Book Now
+                </button>
+
+            </div>
+
+
+            <div class="room">
+
+                <h3>Room 103 - Deluxe</h3>
+
+                <p>
+                    Price: ₹5000 per night
+                </p>
+
+                <button>
+                    Book Now
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            Smart Hotel Reservation System
+        </p>
+
+    </footer>
+
+
+    <script>
+
+        function showRooms() {
+
+            document
+                .getElementById("rooms")
+                .scrollIntoView();
+
+        }
+
+    </script>
+
+</body>
+
+</html>
