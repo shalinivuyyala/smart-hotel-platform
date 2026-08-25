@@ -5,6 +5,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
+                echo 'Getting latest code from GitHub...'
                 git branch: 'main',
                     url: 'https://github.com/shalinivuyyala/smart-hotel-platform.git'
             }
@@ -19,8 +20,8 @@ pipeline {
 
         stage('Test') {
             steps {
-                echo 'Running tests...'
-                echo 'Smart Hotel tests completed successfully!'
+                echo 'Testing Smart Hotel Platform...'
+                sh 'docker compose config'
             }
         }
 
@@ -34,11 +35,11 @@ pipeline {
 
     post {
         success {
-            echo 'Smart Hotel CI/CD Pipeline completed successfully!'
+            echo 'Smart Hotel CI/CD completed successfully!'
         }
 
         failure {
-            echo 'Smart Hotel CI/CD Pipeline failed.'
+            echo 'Smart Hotel CI/CD failed!'
         }
     }
 }
